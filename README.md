@@ -32,3 +32,9 @@ https://poprtech.com
 
 Josephe Buchanan (POP Buchanan)
 Founder, POPR Technologies Inc.
+
+## Repository Files
+
+- Mission
+- Products
+- Contact
